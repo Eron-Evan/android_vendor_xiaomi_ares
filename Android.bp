@@ -160,3 +160,10 @@ prebuilt_etc_xml {
 	soc_specific: true,
 }
 
+install_symlink {
+	name: "android.hardware.media.c2@1_android.hardware.media.c2@1_symlink",
+	soc_specific: true,
+	installed_location: "bin/hw/android.hardware.media.c2@1.2-mediatek",
+	symlink_target: "/vendor/bin/hw/android.hardware.media.c2@1.2-mediatek-64b",
+}
+
